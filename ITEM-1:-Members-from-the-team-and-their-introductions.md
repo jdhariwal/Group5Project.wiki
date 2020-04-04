@@ -1,0 +1,14 @@
+## Alex Kurnovskiy
+Alex Kurnovskiy is a student at California State University, East Bay (2017– present). Bachelor of Science Degree Candidate and Information Technology Management (minor) in the Fall of 2020. Also, a student of City College of San Francisco (2015- present): Computer Networking & Information Technology, Network Security Associated Degree Candidate in the Fall of 2020. Has several years of experience as a Software Quality Assurance engineer.  Returned to school in the Summer of 2015 looking to learn more about the U.S. healthcare industry and IT Management. Excelling in all his coursework, he successfully transferred to Cal State where, while studying business aspects of healthcare, he also took an IT management class. He quickly realized that my passions were still in the IT sector and as much as in healthcare. Concurrently working on my bachelor’s degree major in Health Science and minor in IT Management at Cal State. His strong work ethic, education, diverse background, and desire to learn and succeed will also benefit many teams of professionals.
+
+## Jasminder “Jess” Dhariwal 
+Jasminder "Jess" Dhariwal is a student at California State University, East Bay pursuing a Bachelor’s Degree in Computer Science. After a 7 year hiatus from school, Jess found his passion for programming and the field of cybersecurity and has just begun his tenure at East Bay. With his experience at Stanford Health Care, he brings a wealth of knowledge pertaining to the healthcare field and stresses the importance of cybersecurity involving patient information. His experience combined with his strong work ethic and dedication makes Jess a unique addition to the team.
+
+## Erik Menjivar 
+Erik Menjivar is a transfer student to CSUEB who is working on a Bachelor's Degree in Computer Science with a minor in Mathematics. He is interested in learning and obtaining a job in the cybersecurity field here in the San Francisco Bay Area. What he brings to the team is knowledge and usage of many popular antivirus programs across multiple platforms and an eye for what a consumer is ultimately looking for in a product. 
+
+## Kaung Arkar 
+Kaung Arkar is a transfer student in CSUEB and also working on a Bachelor's Degree in Computer Science. Aiming to work in a field related to cybersecurity, and was responsible for this topic when starting up this company. The main reasons came from my interest in flaws related to security and the current limits that exist in protecting everyone online. I’m lacking in proper experience but what I believe I can offer to this team is all the ideas and curiosity I had towards this subject before. That and the unity needed for this group to proceed by keeping track of not only what our personal ideals and goals were but to combine it together as a whole in order to make a concrete idea of what this company should strive for.
+
+## Daniel
+
