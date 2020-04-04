@@ -1,9 +1,9 @@
 Welcome to the Vi-Bye wiki!
 
-Table of Contents:
-* ITEM 1
-* ITEM 2
-* ITEM 3
+List of things to work on.
+* ITEM 1 (done)
+* ITEM 2 (in progress)
+* ITEM 3 (in progress)
 * ITEM 4
 * ITEM 5
 
