@@ -1,10 +1,10 @@
-=head1 "Insert the slogan here"
+=head1 "Flaw-free and virus-free"
 
-This company, Vi-bye, and its goals are to provide one of the most preferred if not the only option from now on in terms of antivirus software. 
+This company, Vi-bye, and its goals are to provide a new option that becomes one of the most preferred options against other antivirus software. 
 
 =head3 I<How is this company any different from others?>
 
-Our main emphasis is on the fact company is that this software and its availability will be B<free> for all users. There will be no cost by subscriptions or any extreme price tag attached to it. This is how we aim to gain trust from our potential customers, as well as our way of garnering attention from those willing to try our product.
+Our main emphasis is on the fact company is that this software and its availability will be B<free> for all users. There will be no cost by subscriptions or any extreme price tag attached to it. This is how we aim to gain trust from our potential customers, as well as our way of garnering attention from those willing to try our product. That and our emphasis on the customers, where most of the functions and capabilities are all made to be beneficial to the customers. Some examples are like including an option to notify the user after the virus was handled with on how the attack was commenced, or the emphasis on cyber hygiene in order to prevent the user from falling into the trap. Though within moderation in order to keep our promises on no pop-ups or spamming notifications.
 
 =head3 I<How will this company continue to exist in terms of making a profit then?>
 
@@ -17,7 +17,5 @@ Instead, our main target would not be from the customers but from the ones we ar
 What we want to offer to society is a company that decided to go against the norms. To be able to make through this without any compromise in terms of both satisfying the customer and keeping it free/easily accessible. All while having it just as capable of keeping up with or surpass against the current options available. 
 
 This meant that as the years go on, we want to make sure our personal policies when starting this company would remain unchanged. That we will never decide to add products with expensive price tags all the sudden or begin to focus ourselves more towards profit. Even if other companies may have done similar statements, our definition of succeeding here means we never had to make such compromises in order to continue. That and of course to be able to create a product fill with satisfaction from both ourselves and from the customers.
-
-
 
 
