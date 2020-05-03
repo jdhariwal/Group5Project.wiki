@@ -1,6 +1,6 @@
 =head1 "Flaw-Free and Virus-Free"
 
-This company, Vi-bye, and its goals are to provide a new option that becomes one of the most preferred options against other antivirus software. 
+This company, Vi-Bye, and its goals are to provide a new option that becomes one of the most preferred options against other antivirus software. 
 
 =head3 I<How is this company any different from others?>
 
