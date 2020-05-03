@@ -4,7 +4,7 @@ This company, Vi-bye, and its goals are to provide a new option that becomes one
 
 =head3 I<How is this company any different from others?>
 
-Our main emphasis is on the fact company is that this software and its availability will be B<free> for all users. There will be no cost by subscriptions or any extreme price tag attached to it. This is how we aim to gain trust from our potential customers, as well as our way of garnering attention from those willing to try our product. That and our emphasis on the customers, where most of the functions and capabilities are all made to be beneficial to the customers. Some examples are like including an option to notify the user after the virus was handled with on how the attack was commenced, or the emphasis on cyber hygiene in order to prevent the user from falling into the trap. Though within moderation in order to keep our promises on no pop-ups or spamming notifications.
+Our main emphasis is that this software and its availability will be B<free> for all users. There will be no cost by subscriptions or any extreme price tag attached to it. This is how we aim to gain trust from our potential customers, as well as our way of garnering attention from those willing to try our product. That and our emphasis on the customers, where most of the functions and capabilities are all made to be beneficial to the customers. Some examples are like including an option to notify the user after the virus was handled with on how the attack was commenced, or the emphasis on cyber hygiene in order to prevent the user from falling into the trap. Though within moderation in order to keep our promises on no pop-ups or spamming notifications.
 
 =head3 I<How will this company continue to exist in terms of making a profit then?>
 
