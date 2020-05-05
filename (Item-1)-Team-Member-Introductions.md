@@ -10,5 +10,6 @@ Erik Menjivar is a transfer student to CSUEB who is working on a Bachelor's Degr
 ## Kaung Arkar 
 Kaung Arkar is a transfer student in CSUEB and also working on a Bachelor's Degree in Computer Science. Aiming to work in a field related to cybersecurity, and was responsible for this topic when starting up this company. The main reasons came from my interest in flaws related to security and the current limits that exist in protecting everyone online. I’m lacking in proper experience but what I believe I can offer to this team is all the ideas and curiosity I had towards this subject before. That and the unity needed for this group to proceed by keeping track of not only what our personal ideals and goals were but to combine it together as a whole in order to make a concrete idea of what this company should strive for.
 
-
+## Daniel Van Gaasbeck
+Daniel Van Gaasbeck is an Undergrad at CSU East Bay. They are studying computer science with an emphasis in Software Engineering and a minor in Japanese. Daniel has extensive experience using and comparing different antivirus software and what they have to offer. They also have experience with network security through CSUEB classes.
 
